@@ -1,0 +1,54 @@
+{
+  "locales": {
+    "zh-cn": {
+      "name": "中文",
+      "nav": [
+        "简介",
+        "经历",
+        "研究",
+        "课程",
+        "兴趣"
+      ],
+      "tag": "个人主页",
+      "lead": "韩明宇的个人主页",
+      "intro": "我是韩明宇，北京大学数学科学学院2023级本科生，专业为计算数学，目前的研究方向是神经算子。",
+      "note": "主页正在逐步整理，具体内容将陆续补充。",
+      "explore": "探索这个主页",
+      "about": "关于我",
+      "aside": "",
+      "asideText": "数学、应用数学，社会责任，以及跨越语言的阅读与表达。",
+      "foot": "学习 · 研究 · 语言",
+      "theme": "切换浅色／深色",
+      "skip": "跳到正文",
+      "back": "返回首页",
+      "empty": "内容待补充",
+      "descs": [
+        "认识我，以及这个主页",
+        "教育经历与重要活动",
+        "问题、项目与阶段性成果",
+        "课程、笔记与学习材料",
+        "学术之外，值得记录的事物"
+      ],
+      "featuredTitle": "外国语与翻译",
+      "featured": [
+        {
+          "title": "English",
+          "url": "/interests/languages/english/",
+          "description": "译作、学习笔记与随记。"
+        },
+        {
+          "title": "Русский",
+          "url": "/interests/languages/russian/",
+          "description": "译作、学习笔记与随记。"
+        }
+      ]
+    }
+  },
+  "slugs": [
+    "",
+    "experience",
+    "research",
+    "learning",
+    "interests"
+  ]
+}

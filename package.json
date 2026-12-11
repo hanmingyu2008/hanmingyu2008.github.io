@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "@shopify/prettier-plugin-liquid": "1.10.0",
+    "prettier": "^3.7.4",
+    "liquidjs": "^10.25.0",
+    "markdown-it": "^14.1.0",
+    "yaml": "^2.8.0"
+  },
+  "private": true,
+  "scripts": {
+    "preview:build": "node tools/preview.mjs",
+    "preview": "node tools/preview.mjs && node tools/serve.mjs",
+    "page:new": "node tools/new-page.mjs"
+  }
+}
