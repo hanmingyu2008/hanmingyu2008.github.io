@@ -11,12 +11,12 @@
       ],
       "tag": "个人主页",
       "lead": "韩明宇的个人主页",
-      "intro": "我是韩明宇，北京大学数学科学学院2023级本科生，专业为计算数学，目前的研究方向是神经算子。",
+      "intro": "我是韩明宇，北京大学数学科学学院计算数学专业2023级本科生，目前在黄政宇老师的指导下研究神经算子。",
       "note": "主页正在逐步整理，具体内容将陆续补充。",
       "explore": "探索这个主页",
       "about": "关于我",
       "aside": "",
-      "asideText": "数学、应用数学，社会责任，以及跨越语言的阅读与表达。",
+      "asideText": "数学与应用数学、社会责任，以及跨越语言的阅读与表达。",
       "foot": "学习 · 研究 · 语言",
       "theme": "切换浅色／深色",
       "skip": "跳到正文",
@@ -33,13 +33,58 @@
       "featured": [
         {
           "title": "English",
-          "url": "/interests/languages/english/",
-          "description": "译作、学习笔记与随记。"
+          "url": "/interests/languages/#english",
+          "description": "学习笔记与译作。"
         },
         {
           "title": "Русский",
-          "url": "/interests/languages/russian/",
-          "description": "译作、学习笔记与随记。"
+          "url": "/interests/languages/#russian",
+          "description": "学习笔记与译作。"
+        }
+      ],
+      "siteName": "韩明宇"
+    },
+    "en-us": {
+      "name": "English",
+      "siteName": "Bruce Mingyu Han",
+      "nav": [
+        "About",
+        "Experience",
+        "Research",
+        "Coursework",
+        "Interests"
+      ],
+      "tag": "PERSONAL WEBSITE",
+      "lead": "Bruce Mingyu Han",
+      "intro": "I am an undergraduate majoring in Computational Mathematics at Peking University, working on neural operators under the supervision of Daniel Zhengyu Huang.",
+      "note": "This website is a work in progress. Further materials will be added gradually.",
+      "explore": "Explore",
+      "about": "About me",
+      "aside": "",
+      "asideText": "Mathematics and applied mathematics, social responsibility, and reading and writing across languages.",
+      "foot": "Learning · Research · Languages",
+      "theme": "Toggle light / dark theme",
+      "skip": "Skip to content",
+      "back": "Back to home",
+      "empty": "Materials to be added",
+      "descs": [
+        "About me and this website",
+        "Education, student service, and selected awards",
+        "Research interests, papers, and topic notes",
+        "Undergraduate courses, organized by semester",
+        "Languages, translation, sports, and other interests"
+      ],
+      "featuredTitle": "Languages and Translation",
+      "featured": [
+        {
+          "title": "English",
+          "url": "/interests/languages/#english",
+          "description": "Study notes and translations."
+        },
+        {
+          "title": "Русский",
+          "url": "/interests/languages/#russian",
+          "description": "Study notes and translations."
         }
       ]
     }

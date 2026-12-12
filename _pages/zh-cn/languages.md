@@ -9,16 +9,24 @@ parent_url: /interests/
 parent_title: "兴趣"
 ---
 
-这里按语言整理外国语学习与翻译相关的内容。
+这里按语言整理学习笔记和译作。
 
-## English
+<h2 id="english">English</h2>
 
-与英语相关的译作、学习笔记和随记。
+### 学习笔记
 
-[English]({{ '/interests/languages/english/' | relative_url }})
+暂无学习笔记。
 
-## Русский
+### 译作
 
-与俄语相关的译作、学习笔记和随记。
+[查看英语译作目录]({{ '/interests/languages/english/translations/' | relative_url }})
 
-[Русский]({{ '/interests/languages/russian/' | relative_url }})
+<h2 id="russian">Русский</h2>
+
+### 学习笔记
+
+[俄语学习笔记]({{ '/interests/languages/russian/notes/' | relative_url }})
+
+### 译作
+
+暂无译作。

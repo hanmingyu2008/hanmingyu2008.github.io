@@ -12,6 +12,39 @@
 .prose mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.5rem 0}.math-block{max-width:100%;overflow-x:auto}
 
 /* Keep table headings aligned with their cells and wrapped rows aligned at the top. */
+/* Long translations use one reading column; both preview and Jekyll footnotes are styled. */
+.reading-page .page-heading,
+.reading-page .article-layout {
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.reading-page .page-heading h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+.reading-page .article-layout {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+.reading-page .article-layout > .prose { grid-row: 2; }
+.reading-page .article-layout > .margin-note {
+  grid-row: 1;
+  border-left: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 1rem;
+}
+.reading-page .prose { line-height: 1.95; }
+.prose .footnotes {
+  font-size: .9rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+}
+.prose .footnotes li { margin-bottom: 1rem; }
+.prose .footnotes p { margin-bottom: .75rem; }
+.prose sup a { text-decoration: none; }
+.prose :target { scroll-margin-top: 2rem; }
+
 .prose table {
   width: 100%;
   border-collapse: collapse;

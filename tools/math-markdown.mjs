@@ -17,6 +17,10 @@ export default function mathMarkdown(md) {
     const start = state.bMarks[startLine] + state.tShift[startLine];
     const first = state.src.slice(start, state.eMarks[startLine]);
     if (!first.startsWith('$$')) return false;
+    // A paragraph can begin with inline math and continue with ordinary text.
+    // Do not swallow following paragraphs while looking for a block terminator.
+    const inlineEnd = first.indexOf('$$', 2);
+    if (inlineEnd >= 0 && first.slice(inlineEnd + 2).trim()) return false;
     let end = startLine;
     let source = first.slice(2);
     if (!source.trimEnd().endsWith('$$')) {

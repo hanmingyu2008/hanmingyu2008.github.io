@@ -8,14 +8,14 @@ nav: false
 nav_order: 4
 ---
 
-我的兴趣包括外国语、翻译，以及羽毛球、乒乓球和跳绳等运动。
+学习之余，我喜欢运动和散步，也喜欢学习外国语和翻译。
 
 ## 外国语与翻译
 
 [外国语与翻译总览]({{ '/interests/languages/' | relative_url }})
 
-- [English]({{ '/interests/languages/english/' | relative_url }})
-- [Русский]({{ '/interests/languages/russian/' | relative_url }})
+- [English]({{ '/interests/languages/#english' | relative_url }})
+- [Русский]({{ '/interests/languages/#russian' | relative_url }})
 
 ## 运动
 

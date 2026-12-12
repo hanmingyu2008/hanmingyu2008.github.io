@@ -1,16 +1,18 @@
 <!doctype html>
 <html lang="{{ site.active_lang }}">
 {% assign ui = site.data.personal.locales[site.active_lang] %}
+{% assign display_name = ui.siteName | default: site.title %}
+{% assign language_prefix = '' %}{% if site.active_lang != site.default_lang %}{% assign language_prefix = site.active_lang | prepend: '/' %}{% endif %}
 {% assign home = false %}{% if page.page_id == 'about' %}{% assign home = true %}{% endif %}
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
-  <meta name="description" content="{{ ui.intro | escape }}">
+  <title>{{ page.title | escape }} · {{ display_name | escape }}</title>
+  <meta name="description" content="{{ page.description | default: ui.intro | escape }}">
   <link rel="icon" href="{{ '/assets/img/personal-icon.svg' | relative_url }}" type="image/svg+xml">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="canonical" {% static_href %}href="{{ site.url }}{{ site.baseurl_root }}{{ language_prefix }}{{ page.url }}"{% endstatic_href %}>
   {% if site.languages.size > 1 %}{% for language in site.languages %}
     {% assign prefix = language | prepend: '/' %}{% if language == site.default_lang %}{% assign prefix = '' %}{% endif %}
-    <link rel="alternate" hreflang="{{ language }}" {% static_href %}href="{{ site.url }}{{ site.baseurl_root }}{{ prefix }}{{ page.url }}"{% endstatic_href %}>
+    {% if page.permalink_lang[language] %}<link rel="alternate" hreflang="{{ language }}" {% static_href %}href="{{ site.url }}{{ site.baseurl_root }}{{ prefix }}{{ page.permalink_lang[language] }}"{% endstatic_href %}>{% endif %}
   {% endfor %}{% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
   <script src="{{ '/assets/js/personal.js' | relative_url }}"></script>
@@ -19,14 +21,15 @@
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
   {% endif %}
 </head>
-<body class="page-{{ page.page_id | escape }}">
+<body class="page-{{ page.page_id | escape }}{% if page.reading %} reading-page{% endif %}">
 <a class="skip-link" href="#main">{{ ui.skip }}</a>
 <header class="site-header"><div class="header-inner">
-  <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">h.</span><span>{{ site.title }}</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">h.</span><span>{{ display_name }}</span></a>
   <div class="header-controls">{% if site.languages.size > 1 %}<nav class="language-nav" aria-label="Language">
   {% for language in site.languages %}
     {% assign prefix = language | prepend: '/' %}{% if language == site.default_lang %}{% assign prefix = '' %}{% endif %}
-    <a {% static_href %}href="{{ site.baseurl_root }}{{ prefix }}{{ page.url }}"{% endstatic_href %} lang="{{ language }}" hreflang="{{ language }}" {% if language == site.active_lang %}aria-current="true"{% endif %}>{{ site.data.personal.locales[language].name }}</a>
+    {% if page.permalink_lang[language] %}<a {% static_href %}href="{{ site.baseurl_root }}{{ prefix }}{{ page.permalink_lang[language] }}"{% endstatic_href %} lang="{{ language }}" hreflang="{{ language }}" {% if language == site.active_lang %}aria-current="true"{% endif %}>{{ site.data.personal.locales[language].name }}</a>
+    {% elsif language == 'en-us' and page.english_index %}<a {% static_href %}href="{{ site.baseurl_root }}/en-us{{ page.english_index }}"{% endstatic_href %} lang="en">English index</a>{% endif %}
   {% endfor %}</nav>{% endif %}<button class="theme-toggle" id="theme-toggle" aria-label="{{ ui.theme }}" title="{{ ui.theme }}"><span aria-hidden="true">◐</span></button></div>
 </div></header>
 <div class="page-shell">
@@ -39,7 +42,7 @@
 <main id="main">
 {% if home %}
 <section class="hero"><div class="hero-copy"><p class="eyebrow">{{ ui.tag }}</p><h1>{{ ui.lead }}</h1><p class="intro">{{ ui.intro }}</p><a class="text-link" href="https://github.com/hanmingyu2008">GitHub / hanmingyu2008</a></div>
-<aside class="profile-panel"><div class="monogram" aria-hidden="true">h<span>.</span></div><p class="profile-name">{{ site.title }}</p><p>{{ ui.aside }}</p>{% if site.languages.size > 1 %}<div class="profile-languages" aria-label="Website languages">{% for language in site.languages %}<span>{{ site.data.personal.locales[language].name }}</span>{% endfor %}</div>{% endif %}</aside></section>
+<aside class="profile-panel"><div class="monogram" aria-hidden="true">h<span>.</span></div><p class="profile-name">{{ display_name }}</p><p>{{ ui.aside }}</p></aside></section>
 <div class="home-content"><article class="prose">{{ content }}</article><aside class="margin-note">{{ ui.asideText }}</aside></div>
 <section class="directory" aria-labelledby="translations-heading"><h2 id="translations-heading">{{ ui.featuredTitle }}</h2><div class="directory-grid">
 {% for item in ui.featured %}<a class="directory-item" href="{% if item.url contains '://' %}{{ item.url | escape }}{% else %}{{ item.url | relative_url }}{% endif %}"><h3>{{ item.title }}</h3><p>{{ item.description }}</p></a>{% endfor %}
@@ -55,5 +58,5 @@
 <div class="article-layout"><article class="prose">{{ content }}</article><aside class="margin-note">{% if page.parent_url %}<a href="{{ page.parent_url | relative_url }}">{{ page.parent_title }}</a><br><br>{% endif %}<a href="{{ '/' | relative_url }}">{{ ui.back }}</a></aside></div>
 {% endif %}
 </main>
-<footer class="site-footer"><span>© {{ site.time | date: '%Y' }} {{ site.title }}</span><span>{{ ui.foot }}</span><span>Built with <a href="https://github.com/george-gca/multi-language-al-folio">al-folio</a></span></footer>
+<footer class="site-footer"><span>© {{ site.time | date: '%Y' }} {{ display_name }}</span><span>{{ ui.foot }}</span><span>Built with <a href="https://github.com/george-gca/multi-language-al-folio">al-folio</a></span></footer>
 </div></body></html>

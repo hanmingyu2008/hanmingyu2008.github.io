@@ -17,13 +17,14 @@ npm run preview
 | 想做什么 | 修改哪里 |
 | --- | --- |
 | 写中文简介、经历、研究、课程、译作、兴趣 | `_pages/zh-cn/` |
+| 修改英文框架与目录介绍 | `_pages/en-us/` |
 | 改导航文字和首页引言 | `_data/personal.json` |
 | 放 PDF、图片 | `assets/pdf/`、`assets/img/` |
 | 调整颜色、字体、排版 | `assets/css/personal.css` |
 | 调整页面整体结构 | `_layouts/personal.liquid` |
 | 改站点标题、网址与默认语言 | `_config.yml` |
 
-添加普通链接、PDF 链接和更多段落只需编辑 Markdown。也可以增加新的页面或栏目，无需重新搭站。目前只保留中文版，先完成中文内容；以后再添加英文和俄文版本。
+添加普通链接、PDF 链接和更多段落只需编辑 Markdown。现在提供中文及英文框架页；译作、面元法笔记等详情只维护中文正文，英文目录标明 “In Chinese” 并链接中文原文。建页命令默认只创建一份中文详情页。
 
 ## 其余目录的用途
 
