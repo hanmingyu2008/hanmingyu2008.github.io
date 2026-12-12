@@ -49,6 +49,13 @@ ninja.data = [{
           window.open("https://github.com/hanmingyu2008", "_blank");
         },
       },{
+          id: 'lang-en-us',
+          title: 'en-us',
+          section: 'Languages',
+          handler: () => {
+            window.location.href = "/en-us" + updatedUrl;
+          },
+        },{
       id: 'light-theme',
       title: 'Change theme to light',
       description: 'Change the theme of the site to Light',
