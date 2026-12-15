@@ -13,4 +13,8 @@ english_index: /interests/languages/#russian
 reading: true
 ---
 
-暂无笔记。
+## 字母与正字法
+
+1. [俄语字母]({{ '/interests/languages/russian/notes/alphabet/' | relative_url }})
+2. [俄语常见发音规则]({{ '/interests/languages/russian/notes/pronunciation/' | relative_url }})
+3. [俄语基础正字法]({{ '/interests/languages/russian/notes/orthography/' | relative_url }})

@@ -10,7 +10,7 @@ nav_order: 0
 
 ## About me
 
-I am Bruce Mingyu Han, a fourth-year undergraduate in the School of Mathematical Sciences at Peking University. I entered the university in 2023 and major in Computational Mathematics in the Department of Information and Computational Science. I was born in Beijing on August 28, 2008.
+I am Bruce Mingyu Han, a fourth-year undergraduate in the School of Mathematical Sciences at Peking University. I entered the university in 2023 and major in Computational Mathematics in the Department of Information and Computational Science.
 
 My undergraduate studies include foundational mathematics, computational mathematics, and a range of courses in probability and statistics. Details of my [coursework]({{ '/learning/' | relative_url }}) and [awards]({{ '/experience/' | relative_url }}) are available on this website.
 
